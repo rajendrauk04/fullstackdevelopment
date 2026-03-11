@@ -1,0 +1,60 @@
+.left_sidebar{
+    height: 100vh;
+    overflow: auto;
+    background-color: lightgray;
+    padding: 0px !important;
+}
+.right_dashboard{
+    overflow: hidden !important;
+    height: 100vh;
+    overflow: auto;
+    background-color: lightcyan;
+}
+
+
+.profile-photo{
+    border-radius: 100px;
+    width: 50px;
+    border: 1px solid lightgray;
+}
+
+
+.chat{
+    padding: 20px 20px;
+}
+
+.sender{
+    width: fit-content;
+    background-color: gray;
+    padding: 4px 8px;
+    border-radius: 0px 6px 6px 6px;
+    color: white;
+    margin-right: auto;
+    margin-top: 9px;
+    max-width: 500px;
+}
+
+.receiver{
+    margin-top: 9px;
+    width: fit-content;
+    max-width: 500px;
+    margin-left: auto;
+    background-color: rgb(8, 71, 207);
+    color: white;
+    padding: 4px 8px;
+    border-radius: 6px 0px 6px 6px;
+}
+
+.msg_input{
+    position: fixed;
+    bottom: 4px;
+    width: 100%;
+    display: flex;
+    gap: 20px;
+}
+
+.msg_input > input{
+    width: 65%;
+    height: 40px;
+    font-size: 20px;
+}
